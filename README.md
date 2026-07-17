@@ -1,0 +1,1 @@
+# guidance-for-retail-analytics-using-generative-ai-on-aws
